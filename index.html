@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Manik Kumar's personal portfolio website">
+
+    <title>Manik Kumar | Portfolio</title>
+
+    <style>
+
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f6fb;
+            color: #333;
+            line-height: 1.6;
+            transition: 0.3s;
+        }
+
+        
+        header {
+            background: #dcfce7;
+            color: #14532d;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header h2 {
+            color: #14532d;
+        }
+
+        nav a {
+            color: #14532d;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #16a34a;
+        }
+
+     
+        #home {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        #home h1 {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        #home h1 span {
+            color: #16a34a;
+        }
+
+        #home p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        
+        .btn {
+            display: inline-block;
+            background: #16a34a;
+            color: white;
+            padding: 11px 22px;
+            margin: 8px;
+            border-radius: 6px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #14532d;
+            transform: translateY(-2px);
+        }
+
+       
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+            color: #14532d;
+        }
+
+       
+        .about-box {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        
+        .education-box {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 22px;
+            border-left: 5px solid #16a34a;
+            border-radius: 8px;
+        }
+
+        
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            font-weight: bold;
+        }
+
+      
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(22,163,74,0.15);
+        }
+
+        .project-card h3 {
+            color: #16a34a;
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            margin-bottom: 15px;
+        }
+
+        .project-card span {
+            font-size: 13px;
+            color: #555;
+            font-weight: bold;
+        }
+
+        
+        .contact-box {
+            text-align: center;
+            background: white;
+            max-width: 700px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .contact-box p {
+            margin: 8px 0;
+        }
+
+        .contact-box a:not(.btn) {
+            color: #15803d;
+            text-decoration: none;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+       
+        footer {
+            background: #14532d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        body.dark {
+            background: #111827;
+            color: #f9fafb;
+        }
+
+        body.dark header {
+            background: #1f3b2b;
+        }
+
+        body.dark header h2,
+        body.dark nav a {
+            color: #f0fdf4;
+        }
+
+        body.dark nav a:hover {
+            color: #86efac;
+        }
+
+        body.dark .section-title,
+        body.dark #home h1 span {
+            color: #86efac;
+        }
+
+        body.dark .about-box,
+        body.dark .education-box,
+        body.dark .skill,
+        body.dark .project-card,
+        body.dark .contact-box {
+            background: #1f2937;
+            color: white;
+        }
+
+        body.dark .project-card h3,
+        body.dark .contact-box a:not(.btn) {
+            color: #86efac;
+        }
+
+        body.dark .project-card span {
+            color: #d1d5db;
+        }
+
+        /* Mobile responsive design */
+        @media (max-width: 650px) {
+
+            header {
+                justify-content: center;
+                padding: 18px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            #home h1 {
+                font-size: 32px;
+            }
+
+            section {
+                padding: 45px 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+   
+    <header>
+
+        <h2>Manik Kumar</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="btn" id="themeBtn">Dark Mode</button>
+
+    </header>
+
+    <main>
+
+        
+        <section id="home">
+
+            <h1>Hi, I'm <span>Manik</span></h1>
+
+            <p>
+                B.Tech Computer Science Student | 2nd Year
+            </p>
+
+            <p>
+                Interested in Software Development,
+                Data Analytics and Artificial Intelligence.
+            </p>
+
+            <div>
+                <a href="#projects" class="btn">View My Projects</a>
+
+                <a href="resume.pdf" class="btn" download>
+                    Download Resume
+                </a>
+            </div>
+
+        </section>
+
+        
+        <section id="about">
+
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-box">
+
+                <p>
+                    Hello! I am Manik Kumar, a second-year
+                    B.Tech Computer Science student.
+
+                    I have a strong interest in programming,
+                    software development, web technologies
+                    and Artificial Intelligence.
+
+                    I am continuously improving my technical
+                    skills by solving coding problems and
+                    building practical projects.
+
+                    My goal is to become a skilled software
+                    developer and work on real-world
+                    technology solutions.
+                </p>
+
+            </div>
+
+        </section>
+
+       
+        <section id="education">
+
+            <h2 class="section-title">Education</h2>
+
+            <div class="education-box">
+
+                <h3>Bachelor of Technology (B.Tech)</h3>
+
+                <p>Computer Science and Engineering</p>
+
+                <p>PW Institute of Innovation</p>
+
+                <p>Currently pursuing - 2nd Year</p>
+
+            </div>
+
+        </section>
+
+       
+        <section id="skills">
+
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-container">
+
+                <div class="skill">C Programming</div>
+                <div class="skill">C++</div>
+                <div class="skill">Java</div>
+                <div class="skill">Python</div>
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">SQL</div>
+                <div class="skill">DBMS</div>
+                <div class="skill">Git & GitHub</div>
+
+            </div>
+
+        </section>
+
+       
+        <section id="projects">
+
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="projects-container">
+
+                <div class="project-card">
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        A responsive personal website
+                        developed using HTML, CSS and JavaScript
+                        to showcase my skills and projects.
+                    </p>
+
+                    <span>HTML | CSS | JavaScript</span>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>Library Management System</h3>
+
+                    <p>
+                        A Java and MySQL based application
+                        designed to manage books, student
+                        records and library operations.
+                    </p>
+
+                    <span>Java | MySQL</span>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>To-Do List Application</h3>
+
+                    <p>
+                        A task management website that allows
+                        users to add, manage and track
+                        their daily activities.
+                    </p>
+
+                    <span>HTML | CSS | JavaScript</span>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>Number Guessing Game</h3>
+
+                    <p>
+                        A simple interactive game where
+                        users guess a randomly generated
+                        number using programming logic.
+                    </p>
+
+                    <span>Python</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact">
+
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="contact-box">
+
+                <p>
+                    I am open to internships,
+                    learning opportunities and
+                    collaboration on projects.
+                </p>
+
+                <p>
+                    Email:
+                    <a href="mailto:kumarmanik1507@gmail.com">
+                        kumarmanik1507@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/manik-kumar"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Visit GitHub
+                    </a>
+                </p>
+
+                <p>
+                    LinkedIn:
+                    <a href="https://www.linkedin.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Add Your LinkedIn Profile
+                    </a>
+                </p>
+
+                <a href="mailto:kumarmanik1507@gmail.com"
+                   class="btn">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+   
+    <footer>
+
+        <p>© 2026 Manik Kumar | Student Portfolio</p>
+
+    </footer>
+
+    
+    <script>
+
+        
+        const button = document.getElementById("themeBtn");
+
+        
+        button.addEventListener("click", function() {
+
+            
+            document.body.classList.toggle("dark");
+
+            
+            if (document.body.classList.contains("dark")) {
+
+                button.textContent = "Light Mode";
+
+            } else {
+
+                button.textContent = "Dark Mode";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
