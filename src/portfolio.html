@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Student Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<style>
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+body {
+
+  background: #f5f5f5;
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+header {
+
+  background: #2c3e50;
+
+  color: #fff;
+
+  padding: 20px;
+
+  text-align: center;
+
+}
+
+header h1 {
+
+  margin-bottom: 5px;
+
+}
+
+nav a {
+
+  margin: 0 10px;
+
+  color: #fff;
+
+  text-decoration: none;
+
+}
+
+section {
+
+  padding: 40px;
+
+}
+
+.project-card {
+
+  background: #fff;
+
+  padding: 20px;
+
+  margin: 15px 0;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+footer {
+
+  background: #2c3e50;
+
+  color: #fff;
+
+  text-align: center;
+
+  padding: 10px;
+
+}
+</style>
+
+<body>
+
+  <header>
+
+    <h1>Manik kumar</h1>
+
+    <p>Computer Science Student</p>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I'm a student passionate about web development and programming.</p>
+
+  </section>
+
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="project-card">
+
+      <h3>Digital portfolio</h3>
+
+      <p>My personal portfolio built with HTML, CSS, and JavaScript.</p>
+
+    </div>
+
+    <div class="project-card">
+
+      <h3>Library Management System</h3>
+
+      <p>A mini project using Java and MySQL.</p>
+
+    </div>
+
+  </section>
+
+  <section id="skills">
+
+    <h2>Skills</h2>
+
+    <ul>
+
+      <li>HTML, CSS, JavaScript</li>
+
+      <li>c,c++,Java</li>
+
+      <li>SQL, Git</li>
+
+    </ul>
+
+  </section>
+
+  <section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>Email: kumarmanik1507@gmail.com</p>
+  </section>
+
+  <footer>
+
+    <p>© 2025 Manik</p>
+
+  </footer>
+
+  <script src="script.js">
+    // Simple scroll effect
+
+document.querySelectorAll("nav a").forEach(link => {
+
+  link.addEventListener("click", e => {
+
+    e.preventDefault();
+
+    document.querySelector(link.getAttribute("href")).scrollIntoView({
+
+      behavior: "smooth"
+
+    });
+
+  });
+
+});
+  </script>
+
+</body>
+
+</html>
